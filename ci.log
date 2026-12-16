@@ -1,0 +1,452 @@
+⚙️  Generating plists...
+⚙️  Generating project...
+⚙️  Writing project...
+Created project at /Users/runner/work/eqplayer-ios/eqplayer-ios/EQPlayer.xcodeproj
+Command line invocation:
+    /Applications/Xcode_26.6.app/Contents/Developer/usr/bin/xcodebuild -list -project EQPlayer.xcodeproj
+
+Information about project "EQPlayer":
+    Targets:
+        EQPlayer
+
+    Build Configurations:
+        Debug
+        Release
+
+    If no build configuration is specified and -scheme is not passed then "Debug" is used.
+
+    Schemes:
+        EQPlayer
+
+Command line invocation:
+    /Applications/Xcode_26.6.app/Contents/Developer/usr/bin/xcodebuild -project EQPlayer.xcodeproj -scheme EQPlayer -configuration Release -sdk iphoneos -derivedDataPath build CODE_SIGNING_ALLOWED=NO CODE_SIGNING_REQUIRED=NO CODE_SIGN_IDENTITY= ARCHS=arm64 ONLY_ACTIVE_ARCH=NO build
+
+Build settings from command line:
+    ARCHS = arm64
+    CODE_SIGN_IDENTITY = 
+    CODE_SIGNING_ALLOWED = NO
+    CODE_SIGNING_REQUIRED = NO
+    ONLY_ACTIVE_ARCH = NO
+    SDKROOT = iphoneos26.5
+
+--- xcodebuild: WARNING: Using the first of multiple matching destinations:
+{ platform:iOS, id:dvtdevice-DVTiPhonePlaceholder-iphoneos:placeholder, name:Any iOS Device }
+{ platform:macOS, arch:arm64, variant:Designed for [iPad,iPhone], id:9217f3d21007b5f45eb57180c77aa83601410290, name:My Mac }
+{ platform:iOS Simulator, id:dvtdevice-DVTiOSDeviceSimulatorPlaceholder-iphonesimulator:placeholder, name:Any iOS Simulator Device }
+note: Using codesigning identity override: 
+ComputePackagePrebuildTargetDependencyGraph
+
+Prepare packages
+
+CreateBuildRequest
+
+SendProjectDescription
+
+CreateBuildOperation
+
+ComputeTargetDependencyGraph
+note: Building targets in dependency order
+note: Target dependency graph (1 target)
+    Target 'EQPlayer' in project 'EQPlayer' (no dependencies)
+
+GatherProvisioningInputs
+
+CreateBuildDescription
+
+ExecuteExternalTool /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang -v -E -dM -arch arm64 -isysroot /Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS26.5.sdk -x objective-c -c /dev/null
+
+ExecuteExternalTool /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang -v -E -dM -isysroot /Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS26.5.sdk -x c -c /dev/null
+
+ExecuteExternalTool /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang -v -E -dM -arch arm64 -isysroot /Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS26.5.sdk -x c -c /dev/null
+
+ExecuteExternalTool /Applications/Xcode_26.6.app/Contents/Developer/usr/bin/actool --print-asset-tag-combinations --output-format xml1 /Users/runner/work/eqplayer-ios/eqplayer-ios/Assets.xcassets
+
+ExecuteExternalTool /Applications/Xcode_26.6.app/Contents/Developer/usr/bin/actool --version --output-format xml1
+
+ExecuteExternalTool /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/ld -version_details
+
+Build description signature: 9d6e57cffc79231bcc9a286c8d90d604
+Build description path: /Users/runner/work/eqplayer-ios/eqplayer-ios/build/Build/Intermediates.noindex/XCBuildData/9d6e57cffc79231bcc9a286c8d90d604.xcbuilddata
+CreateBuildDirectory /Users/runner/work/eqplayer-ios/eqplayer-ios/build/Build/Products
+    cd /Users/runner/work/eqplayer-ios/eqplayer-ios/EQPlayer.xcodeproj
+    builtin-create-build-directory /Users/runner/work/eqplayer-ios/eqplayer-ios/build/Build/Products
+
+CreateBuildDirectory /Users/runner/work/eqplayer-ios/eqplayer-ios/build/Build/Intermediates.noindex
+    cd /Users/runner/work/eqplayer-ios/eqplayer-ios/EQPlayer.xcodeproj
+    builtin-create-build-directory /Users/runner/work/eqplayer-ios/eqplayer-ios/build/Build/Intermediates.noindex
+
+ClangStatCache /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang-stat-cache /Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS26.5.sdk /Users/runner/work/eqplayer-ios/eqplayer-ios/build/SDKStatCaches.noindex/iphoneos26.5-23F81a-688ef53f1462e2c8f657fdc38a81448fee66e23052a0157c865c76b268046726.sdkstatcache
+    cd /Users/runner/work/eqplayer-ios/eqplayer-ios/EQPlayer.xcodeproj
+    /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang-stat-cache /Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS26.5.sdk -o /Users/runner/work/eqplayer-ios/eqplayer-ios/build/SDKStatCaches.noindex/iphoneos26.5-23F81a-688ef53f1462e2c8f657fdc38a81448fee66e23052a0157c865c76b268046726.sdkstatcache
+
+WriteAuxiliaryFile /Users/runner/work/eqplayer-ios/eqplayer-ios/build/Build/Intermediates.noindex/EQPlayer.build/Release-iphoneos/EQPlayer-9397ed3a11e8e3fed850cbf1b34ee622-VFS-iphoneos/all-product-headers.yaml
+    cd /Users/runner/work/eqplayer-ios/eqplayer-ios/EQPlayer.xcodeproj
+    write-file /Users/runner/work/eqplayer-ios/eqplayer-ios/build/Build/Intermediates.noindex/EQPlayer.build/Release-iphoneos/EQPlayer-9397ed3a11e8e3fed850cbf1b34ee622-VFS-iphoneos/all-product-headers.yaml
+
+CreateBuildDirectory /Users/runner/work/eqplayer-ios/eqplayer-ios/build/Build/Intermediates.noindex/SwiftExplicitPrecompiledModules
+    cd /Users/runner/work/eqplayer-ios/eqplayer-ios/EQPlayer.xcodeproj
+    builtin-create-build-directory /Users/runner/work/eqplayer-ios/eqplayer-ios/build/Build/Intermediates.noindex/SwiftExplicitPrecompiledModules
+
+CreateBuildDirectory /Users/runner/work/eqplayer-ios/eqplayer-ios/build/Build/Intermediates.noindex/ExplicitPrecompiledModules
+    cd /Users/runner/work/eqplayer-ios/eqplayer-ios/EQPlayer.xcodeproj
+    builtin-create-build-directory /Users/runner/work/eqplayer-ios/eqplayer-ios/build/Build/Intermediates.noindex/ExplicitPrecompiledModules
+
+CreateBuildDirectory /Users/runner/work/eqplayer-ios/eqplayer-ios/build/Build/Intermediates.noindex/EagerLinkingTBDs/Release-iphoneos
+    cd /Users/runner/work/eqplayer-ios/eqplayer-ios/EQPlayer.xcodeproj
+    builtin-create-build-directory /Users/runner/work/eqplayer-ios/eqplayer-ios/build/Build/Intermediates.noindex/EagerLinkingTBDs/Release-iphoneos
+
+CreateBuildDirectory /Users/runner/work/eqplayer-ios/eqplayer-ios/build/Build/Products/Release-iphoneos
+    cd /Users/runner/work/eqplayer-ios/eqplayer-ios/EQPlayer.xcodeproj
+    builtin-create-build-directory /Users/runner/work/eqplayer-ios/eqplayer-ios/build/Build/Products/Release-iphoneos
+
+WriteAuxiliaryFile /Users/runner/work/eqplayer-ios/eqplayer-ios/build/Build/Intermediates.noindex/EQPlayer.build/Release-iphoneos/EQPlayer.build/Objects-normal/arm64/e6072d4f65d7061329687fe24e3d63a7-common-args.resp (in target 'EQPlayer' from project 'EQPlayer')
+    cd /Users/runner/work/eqplayer-ios/eqplayer-ios
+    write-file /Users/runner/work/eqplayer-ios/eqplayer-ios/build/Build/Intermediates.noindex/EQPlayer.build/Release-iphoneos/EQPlayer.build/Objects-normal/arm64/e6072d4f65d7061329687fe24e3d63a7-common-args.resp
+'-std=gnu11' -fobjc-arc -fobjc-weak -fmodules -gmodules '-fmodules-cache-path=/Users/runner/work/eqplayer-ios/eqplayer-ios/build/ModuleCache.noindex' -fpascal-strings -Os -fno-common '-DNS_BLOCK_ASSERTIONS=1' '-DOBJC_OLD_DISPATCH_PROTOTYPES=0' -g '-fvisibility=hidden' -iquote /Users/runner/work/eqplayer-ios/eqplayer-ios/build/Build/Intermediates.noindex/EQPlayer.build/Release-iphoneos/EQPlayer.build/EQPlayer-generated-files.hmap -I/Users/runner/work/eqplayer-ios/eqplayer-ios/build/Build/Intermediates.noindex/EQPlayer.build/Release-iphoneos/EQPlayer.build/EQPlayer-own-target-headers.hmap -I/Users/runner/work/eqplayer-ios/eqplayer-ios/build/Build/Intermediates.noindex/EQPlayer.build/Release-iphoneos/EQPlayer.build/EQPlayer-all-target-headers.hmap -iquote /Users/runner/work/eqplayer-ios/eqplayer-ios/build/Build/Intermediates.noindex/EQPlayer.build/Release-iphoneos/EQPlayer.build/EQPlayer-project-headers.hmap -I/Users/runner/work/eqplayer-ios/eqplayer-ios/build/Build/Products/Release-iphoneos/include -I/Users/runner/work/eqplayer-ios/eqplayer-ios/build/Build/Intermediates.noindex/EQPlayer.build/Release-iphoneos/EQPlayer.build/DerivedSources-normal/arm64 -I/Users/runner/work/eqplayer-ios/eqplayer-ios/build/Build/Intermediates.noindex/EQPlayer.build/Release-iphoneos/EQPlayer.build/DerivedSources/arm64 -I/Users/runner/work/eqplayer-ios/eqplayer-ios/build/Build/Intermediates.noindex/EQPlayer.build/Release-iphoneos/EQPlayer.build/DerivedSources -F/Users/runner/work/eqplayer-ios/eqplayer-ios/build/Build/Products/Release-iphoneos
+
+WriteAuxiliaryFile /Users/runner/work/eqplayer-ios/eqplayer-ios/build/Build/Intermediates.noindex/EQPlayer.build/Release-iphoneos/EQPlayer.build/Objects-normal/arm64/EQPlayer.LinkFileList (in target 'EQPlayer' from project 'EQPlayer')
+    cd /Users/runner/work/eqplayer-ios/eqplayer-ios
+    write-file /Users/runner/work/eqplayer-ios/eqplayer-ios/build/Build/Intermediates.noindex/EQPlayer.build/Release-iphoneos/EQPlayer.build/Objects-normal/arm64/EQPlayer.LinkFileList
+
+WriteAuxiliaryFile /Users/runner/work/eqplayer-ios/eqplayer-ios/build/Build/Intermediates.noindex/EQPlayer.build/Release-iphoneos/EQPlayer.build/EQPlayer.hmap (in target 'EQPlayer' from project 'EQPlayer')
+    cd /Users/runner/work/eqplayer-ios/eqplayer-ios
+    write-file /Users/runner/work/eqplayer-ios/eqplayer-ios/build/Build/Intermediates.noindex/EQPlayer.build/Release-iphoneos/EQPlayer.build/EQPlayer.hmap
+
+WriteAuxiliaryFile /Users/runner/work/eqplayer-ios/eqplayer-ios/build/Build/Intermediates.noindex/EQPlayer.build/Release-iphoneos/EQPlayer.build/EQPlayer.DependencyStaticMetadataFileList (in target 'EQPlayer' from project 'EQPlayer')
+    cd /Users/runner/work/eqplayer-ios/eqplayer-ios
+    write-file /Users/runner/work/eqplayer-ios/eqplayer-ios/build/Build/Intermediates.noindex/EQPlayer.build/Release-iphoneos/EQPlayer.build/EQPlayer.DependencyStaticMetadataFileList
+
+WriteAuxiliaryFile /Users/runner/work/eqplayer-ios/eqplayer-ios/build/Build/Intermediates.noindex/EQPlayer.build/Release-iphoneos/EQPlayer.build/EQPlayer.DependencyMetadataFileList (in target 'EQPlayer' from project 'EQPlayer')
+    cd /Users/runner/work/eqplayer-ios/eqplayer-ios
+    write-file /Users/runner/work/eqplayer-ios/eqplayer-ios/build/Build/Intermediates.noindex/EQPlayer.build/Release-iphoneos/EQPlayer.build/EQPlayer.DependencyMetadataFileList
+
+WriteAuxiliaryFile /Users/runner/work/eqplayer-ios/eqplayer-ios/build/Build/Intermediates.noindex/EQPlayer.build/Release-iphoneos/EQPlayer.build/EQPlayer-project-headers.hmap (in target 'EQPlayer' from project 'EQPlayer')
+    cd /Users/runner/work/eqplayer-ios/eqplayer-ios
+    write-file /Users/runner/work/eqplayer-ios/eqplayer-ios/build/Build/Intermediates.noindex/EQPlayer.build/Release-iphoneos/EQPlayer.build/EQPlayer-project-headers.hmap
+
+WriteAuxiliaryFile /Users/runner/work/eqplayer-ios/eqplayer-ios/build/Build/Intermediates.noindex/EQPlayer.build/Release-iphoneos/EQPlayer.build/EQPlayer-own-target-headers.hmap (in target 'EQPlayer' from project 'EQPlayer')
+    cd /Users/runner/work/eqplayer-ios/eqplayer-ios
+    write-file /Users/runner/work/eqplayer-ios/eqplayer-ios/build/Build/Intermediates.noindex/EQPlayer.build/Release-iphoneos/EQPlayer.build/EQPlayer-own-target-headers.hmap
+
+WriteAuxiliaryFile /Users/runner/work/eqplayer-ios/eqplayer-ios/build/Build/Intermediates.noindex/EQPlayer.build/Release-iphoneos/EQPlayer.build/EQPlayer-generated-files.hmap (in target 'EQPlayer' from project 'EQPlayer')
+    cd /Users/runner/work/eqplayer-ios/eqplayer-ios
+    write-file /Users/runner/work/eqplayer-ios/eqplayer-ios/build/Build/Intermediates.noindex/EQPlayer.build/Release-iphoneos/EQPlayer.build/EQPlayer-generated-files.hmap
+
+WriteAuxiliaryFile /Users/runner/work/eqplayer-ios/eqplayer-ios/build/Build/Intermediates.noindex/EQPlayer.build/Release-iphoneos/EQPlayer.build/EQPlayer-all-target-headers.hmap (in target 'EQPlayer' from project 'EQPlayer')
+    cd /Users/runner/work/eqplayer-ios/eqplayer-ios
+    write-file /Users/runner/work/eqplayer-ios/eqplayer-ios/build/Build/Intermediates.noindex/EQPlayer.build/Release-iphoneos/EQPlayer.build/EQPlayer-all-target-headers.hmap
+
+WriteAuxiliaryFile /Users/runner/work/eqplayer-ios/eqplayer-ios/build/Build/Intermediates.noindex/EQPlayer.build/Release-iphoneos/EQPlayer.build/EQPlayer-all-non-framework-target-headers.hmap (in target 'EQPlayer' from project 'EQPlayer')
+    cd /Users/runner/work/eqplayer-ios/eqplayer-ios
+    write-file /Users/runner/work/eqplayer-ios/eqplayer-ios/build/Build/Intermediates.noindex/EQPlayer.build/Release-iphoneos/EQPlayer.build/EQPlayer-all-non-framework-target-headers.hmap
+
+MkDir /Users/runner/work/eqplayer-ios/eqplayer-ios/build/Build/Products/Release-iphoneos/EQPlayer.app (in target 'EQPlayer' from project 'EQPlayer')
+    cd /Users/runner/work/eqplayer-ios/eqplayer-ios
+    /bin/mkdir -p /Users/runner/work/eqplayer-ios/eqplayer-ios/build/Build/Products/Release-iphoneos/EQPlayer.app
+
+MkDir /Users/runner/work/eqplayer-ios/eqplayer-ios/build/Build/Intermediates.noindex/EQPlayer.build/Release-iphoneos/EQPlayer.build/assetcatalog_output/unthinned (in target 'EQPlayer' from project 'EQPlayer')
+    cd /Users/runner/work/eqplayer-ios/eqplayer-ios
+    /bin/mkdir -p /Users/runner/work/eqplayer-ios/eqplayer-ios/build/Build/Intermediates.noindex/EQPlayer.build/Release-iphoneos/EQPlayer.build/assetcatalog_output/unthinned
+
+MkDir /Users/runner/work/eqplayer-ios/eqplayer-ios/build/Build/Intermediates.noindex/EQPlayer.build/Release-iphoneos/EQPlayer.build/assetcatalog_output/thinned (in target 'EQPlayer' from project 'EQPlayer')
+    cd /Users/runner/work/eqplayer-ios/eqplayer-ios
+    /bin/mkdir -p /Users/runner/work/eqplayer-ios/eqplayer-ios/build/Build/Intermediates.noindex/EQPlayer.build/Release-iphoneos/EQPlayer.build/assetcatalog_output/thinned
+
+GenerateAssetSymbols /Users/runner/work/eqplayer-ios/eqplayer-ios/Assets.xcassets (in target 'EQPlayer' from project 'EQPlayer')
+    cd /Users/runner/work/eqplayer-ios/eqplayer-ios
+    /Applications/Xcode_26.6.app/Contents/Developer/usr/bin/actool /Users/runner/work/eqplayer-ios/eqplayer-ios/Assets.xcassets --compile /Users/runner/work/eqplayer-ios/eqplayer-ios/build/Build/Products/Release-iphoneos/EQPlayer.app --output-format human-readable-text --notices --warnings --export-dependency-info /Users/runner/work/eqplayer-ios/eqplayer-ios/build/Build/Intermediates.noindex/EQPlayer.build/Release-iphoneos/EQPlayer.build/assetcatalog_dependencies --output-partial-info-plist /Users/runner/work/eqplayer-ios/eqplayer-ios/build/Build/Intermediates.noindex/EQPlayer.build/Release-iphoneos/EQPlayer.build/assetcatalog_generated_info.plist --app-icon AppIcon --compress-pngs --enable-on-demand-resources YES --development-region en --target-device iphone --target-device ipad --minimum-deployment-target 14.0 --platform iphoneos --bundle-identifier com.local.eqplayer --generate-objc-asset-symbols /Users/runner/work/eqplayer-ios/eqplayer-ios/build/Build/Intermediates.noindex/EQPlayer.build/Release-iphoneos/EQPlayer.build/DerivedSources/GeneratedAssetSymbols.h --generate-asset-symbol-index /Users/runner/work/eqplayer-ios/eqplayer-ios/build/Build/Intermediates.noindex/EQPlayer.build/Release-iphoneos/EQPlayer.build/DerivedSources/GeneratedAssetSymbols-Index.plist
+/* com.apple.actool.compilation-results */
+/Users/runner/work/eqplayer-ios/eqplayer-ios/build/Build/Intermediates.noindex/EQPlayer.build/Release-iphoneos/EQPlayer.build/DerivedSources/GeneratedAssetSymbols-Index.plist
+/Users/runner/work/eqplayer-ios/eqplayer-ios/build/Build/Intermediates.noindex/EQPlayer.build/Release-iphoneos/EQPlayer.build/DerivedSources/GeneratedAssetSymbols.h
+
+
+CompileAssetCatalogVariant thinned /Users/runner/work/eqplayer-ios/eqplayer-ios/build/Build/Products/Release-iphoneos/EQPlayer.app /Users/runner/work/eqplayer-ios/eqplayer-ios/Assets.xcassets (in target 'EQPlayer' from project 'EQPlayer')
+    cd /Users/runner/work/eqplayer-ios/eqplayer-ios
+    /Applications/Xcode_26.6.app/Contents/Developer/usr/bin/actool /Users/runner/work/eqplayer-ios/eqplayer-ios/Assets.xcassets --compile /Users/runner/work/eqplayer-ios/eqplayer-ios/build/Build/Intermediates.noindex/EQPlayer.build/Release-iphoneos/EQPlayer.build/assetcatalog_output/thinned --output-format human-readable-text --notices --warnings --export-dependency-info /Users/runner/work/eqplayer-ios/eqplayer-ios/build/Build/Intermediates.noindex/EQPlayer.build/Release-iphoneos/EQPlayer.build/assetcatalog_dependencies_thinned --output-partial-info-plist /Users/runner/work/eqplayer-ios/eqplayer-ios/build/Build/Intermediates.noindex/EQPlayer.build/Release-iphoneos/EQPlayer.build/assetcatalog_generated_info.plist_thinned --app-icon AppIcon --compress-pngs --enable-on-demand-resources YES --development-region en --target-device iphone --target-device ipad --minimum-deployment-target 14.0 --platform iphoneos
+
+ScanDependencies /Users/runner/work/eqplayer-ios/eqplayer-ios/build/Build/Intermediates.noindex/EQPlayer.build/Release-iphoneos/EQPlayer.build/Objects-normal/arm64/ViewController.o /Users/runner/work/eqplayer-ios/eqplayer-ios/Sources/ViewController.m normal arm64 objective-c com.apple.compilers.llvm.clang.1_0.compiler (in target 'EQPlayer' from project 'EQPlayer')
+    cd /Users/runner/work/eqplayer-ios/eqplayer-ios
+    
+    Using response file: /Users/runner/work/eqplayer-ios/eqplayer-ios/build/Build/Intermediates.noindex/EQPlayer.build/Release-iphoneos/EQPlayer.build/Objects-normal/arm64/e6072d4f65d7061329687fe24e3d63a7-common-args.resp
+    
+    builtin-ScanDependencies -o /Users/runner/work/eqplayer-ios/eqplayer-ios/build/Build/Intermediates.noindex/EQPlayer.build/Release-iphoneos/EQPlayer.build/Objects-normal/arm64/ViewController.o.scan -- /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang -x objective-c -ivfsstatcache /Users/runner/work/eqplayer-ios/eqplayer-ios/build/SDKStatCaches.noindex/iphoneos26.5-23F81a-688ef53f1462e2c8f657fdc38a81448fee66e23052a0157c865c76b268046726.sdkstatcache -target arm64-apple-ios14.0 -fmessage-length\=0 -fdiagnostics-show-note-include-stack -fmacro-backtrace-limit\=0 -fno-color-diagnostics -fmodules-prune-interval\=86400 -fmodules-prune-after\=345600 -fbuild-session-file\=/Users/runner/work/eqplayer-ios/eqplayer-ios/build/ModuleCache.noindex/Session.modulevalidation -fmodules-validate-once-per-build-session -Wnon-modular-include-in-framework-module -Werror\=non-modular-include-in-framework-module -Wno-trigraphs -Wno-missing-field-initializers -Wno-missing-prototypes -Werror\=return-type -Wdocumentation -Wunreachable-code -Wquoted-include-in-framework-header -Wno-implicit-atomic-properties -Werror\=deprecated-objc-isa-usage -Wno-objc-interface-ivars -Werror\=objc-root-class -Wno-arc-repeated-use-of-weak -Wimplicit-retain-self -Wduplicate-method-match -Wno-missing-braces -Wparentheses -Wswitch -Wunused-function -Wno-unused-label -Wno-unused-parameter -Wunused-variable -Wunused-value -Wempty-body -Wuninitialized -Wconditional-uninitialized -Wno-unknown-pragmas -Wno-shadow -Wno-four-char-constants -Wno-conversion -Wconstant-conversion -Wint-conversion -Wbool-conversion -Wenum-conversion -Wno-float-conversion -Wnon-literal-null-conversion -Wobjc-literal-conversion -Wshorten-64-to-32 -Wpointer-sign -Wno-newline-eof -Wno-selector -Wno-strict-selector-match -Wundeclared-selector -Wdeprecated-implementations -Wno-implicit-fallthrough -isysroot /Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS26.5.sdk -fstrict-aliasing -Wprotocol -Wdeprecated-declarations -Wno-sign-conversion -Winfinite-recursion -Wcomma -Wblock-capture-autoreleasing -Wstrict-prototypes -Wno-semicolon-before-method-body -Wunguarded-availability @/Users/runner/work/eqplayer-ios/eqplayer-ios/build/Build/Intermediates.noindex/EQPlayer.build/Release-iphoneos/EQPlayer.build/Objects-normal/arm64/e6072d4f65d7061329687fe24e3d63a7-common-args.resp -MMD -MT dependencies -MF /Users/runner/work/eqplayer-ios/eqplayer-ios/build/Build/Intermediates.noindex/EQPlayer.build/Release-iphoneos/EQPlayer.build/Objects-normal/arm64/ViewController.d --serialize-diagnostics /Users/runner/work/eqplayer-ios/eqplayer-ios/build/Build/Intermediates.noindex/EQPlayer.build/Release-iphoneos/EQPlayer.build/Objects-normal/arm64/ViewController.dia -c /Users/runner/work/eqplayer-ios/eqplayer-ios/Sources/ViewController.m -o /Users/runner/work/eqplayer-ios/eqplayer-ios/build/Build/Intermediates.noindex/EQPlayer.build/Release-iphoneos/EQPlayer.build/Objects-normal/arm64/ViewController.o
+
+ScanDependencies /Users/runner/work/eqplayer-ios/eqplayer-ios/build/Build/Intermediates.noindex/EQPlayer.build/Release-iphoneos/EQPlayer.build/Objects-normal/arm64/main.o /Users/runner/work/eqplayer-ios/eqplayer-ios/Sources/main.m normal arm64 objective-c com.apple.compilers.llvm.clang.1_0.compiler (in target 'EQPlayer' from project 'EQPlayer')
+    cd /Users/runner/work/eqplayer-ios/eqplayer-ios
+    
+    Using response file: /Users/runner/work/eqplayer-ios/eqplayer-ios/build/Build/Intermediates.noindex/EQPlayer.build/Release-iphoneos/EQPlayer.build/Objects-normal/arm64/e6072d4f65d7061329687fe24e3d63a7-common-args.resp
+    
+    builtin-ScanDependencies -o /Users/runner/work/eqplayer-ios/eqplayer-ios/build/Build/Intermediates.noindex/EQPlayer.build/Release-iphoneos/EQPlayer.build/Objects-normal/arm64/main.o.scan -- /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang -x objective-c -ivfsstatcache /Users/runner/work/eqplayer-ios/eqplayer-ios/build/SDKStatCaches.noindex/iphoneos26.5-23F81a-688ef53f1462e2c8f657fdc38a81448fee66e23052a0157c865c76b268046726.sdkstatcache -target arm64-apple-ios14.0 -fmessage-length\=0 -fdiagnostics-show-note-include-stack -fmacro-backtrace-limit\=0 -fno-color-diagnostics -fmodules-prune-interval\=86400 -fmodules-prune-after\=345600 -fbuild-session-file\=/Users/runner/work/eqplayer-ios/eqplayer-ios/build/ModuleCache.noindex/Session.modulevalidation -fmodules-validate-once-per-build-session -Wnon-modular-include-in-framework-module -Werror\=non-modular-include-in-framework-module -Wno-trigraphs -Wno-missing-field-initializers -Wno-missing-prototypes -Werror\=return-type -Wdocumentation -Wunreachable-code -Wquoted-include-in-framework-header -Wno-implicit-atomic-properties -Werror\=deprecated-objc-isa-usage -Wno-objc-interface-ivars -Werror\=objc-root-class -Wno-arc-repeated-use-of-weak -Wimplicit-retain-self -Wduplicate-method-match -Wno-missing-braces -Wparentheses -Wswitch -Wunused-function -Wno-unused-label -Wno-unused-parameter -Wunused-variable -Wunused-value -Wempty-body -Wuninitialized -Wconditional-uninitialized -Wno-unknown-pragmas -Wno-shadow -Wno-four-char-constants -Wno-conversion -Wconstant-conversion -Wint-conversion -Wbool-conversion -Wenum-conversion -Wno-float-conversion -Wnon-literal-null-conversion -Wobjc-literal-conversion -Wshorten-64-to-32 -Wpointer-sign -Wno-newline-eof -Wno-selector -Wno-strict-selector-match -Wundeclared-selector -Wdeprecated-implementations -Wno-implicit-fallthrough -isysroot /Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS26.5.sdk -fstrict-aliasing -Wprotocol -Wdeprecated-declarations -Wno-sign-conversion -Winfinite-recursion -Wcomma -Wblock-capture-autoreleasing -Wstrict-prototypes -Wno-semicolon-before-method-body -Wunguarded-availability @/Users/runner/work/eqplayer-ios/eqplayer-ios/build/Build/Intermediates.noindex/EQPlayer.build/Release-iphoneos/EQPlayer.build/Objects-normal/arm64/e6072d4f65d7061329687fe24e3d63a7-common-args.resp -MMD -MT dependencies -MF /Users/runner/work/eqplayer-ios/eqplayer-ios/build/Build/Intermediates.noindex/EQPlayer.build/Release-iphoneos/EQPlayer.build/Objects-normal/arm64/main.d --serialize-diagnostics /Users/runner/work/eqplayer-ios/eqplayer-ios/build/Build/Intermediates.noindex/EQPlayer.build/Release-iphoneos/EQPlayer.build/Objects-normal/arm64/main.dia -c /Users/runner/work/eqplayer-ios/eqplayer-ios/Sources/main.m -o /Users/runner/work/eqplayer-ios/eqplayer-ios/build/Build/Intermediates.noindex/EQPlayer.build/Release-iphoneos/EQPlayer.build/Objects-normal/arm64/main.o
+
+ScanDependencies /Users/runner/work/eqplayer-ios/eqplayer-ios/build/Build/Intermediates.noindex/EQPlayer.build/Release-iphoneos/EQPlayer.build/Objects-normal/arm64/LibraryViewController.o /Users/runner/work/eqplayer-ios/eqplayer-ios/Sources/LibraryViewController.m normal arm64 objective-c com.apple.compilers.llvm.clang.1_0.compiler (in target 'EQPlayer' from project 'EQPlayer')
+    cd /Users/runner/work/eqplayer-ios/eqplayer-ios
+    
+    Using response file: /Users/runner/work/eqplayer-ios/eqplayer-ios/build/Build/Intermediates.noindex/EQPlayer.build/Release-iphoneos/EQPlayer.build/Objects-normal/arm64/e6072d4f65d7061329687fe24e3d63a7-common-args.resp
+    
+    builtin-ScanDependencies -o /Users/runner/work/eqplayer-ios/eqplayer-ios/build/Build/Intermediates.noindex/EQPlayer.build/Release-iphoneos/EQPlayer.build/Objects-normal/arm64/LibraryViewController.o.scan -- /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang -x objective-c -ivfsstatcache /Users/runner/work/eqplayer-ios/eqplayer-ios/build/SDKStatCaches.noindex/iphoneos26.5-23F81a-688ef53f1462e2c8f657fdc38a81448fee66e23052a0157c865c76b268046726.sdkstatcache -target arm64-apple-ios14.0 -fmessage-length\=0 -fdiagnostics-show-note-include-stack -fmacro-backtrace-limit\=0 -fno-color-diagnostics -fmodules-prune-interval\=86400 -fmodules-prune-after\=345600 -fbuild-session-file\=/Users/runner/work/eqplayer-ios/eqplayer-ios/build/ModuleCache.noindex/Session.modulevalidation -fmodules-validate-once-per-build-session -Wnon-modular-include-in-framework-module -Werror\=non-modular-include-in-framework-module -Wno-trigraphs -Wno-missing-field-initializers -Wno-missing-prototypes -Werror\=return-type -Wdocumentation -Wunreachable-code -Wquoted-include-in-framework-header -Wno-implicit-atomic-properties -Werror\=deprecated-objc-isa-usage -Wno-objc-interface-ivars -Werror\=objc-root-class -Wno-arc-repeated-use-of-weak -Wimplicit-retain-self -Wduplicate-method-match -Wno-missing-braces -Wparentheses -Wswitch -Wunused-function -Wno-unused-label -Wno-unused-parameter -Wunused-variable -Wunused-value -Wempty-body -Wuninitialized -Wconditional-uninitialized -Wno-unknown-pragmas -Wno-shadow -Wno-four-char-constants -Wno-conversion -Wconstant-conversion -Wint-conversion -Wbool-conversion -Wenum-conversion -Wno-float-conversion -Wnon-literal-null-conversion -Wobjc-literal-conversion -Wshorten-64-to-32 -Wpointer-sign -Wno-newline-eof -Wno-selector -Wno-strict-selector-match -Wundeclared-selector -Wdeprecated-implementations -Wno-implicit-fallthrough -isysroot /Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS26.5.sdk -fstrict-aliasing -Wprotocol -Wdeprecated-declarations -Wno-sign-conversion -Winfinite-recursion -Wcomma -Wblock-capture-autoreleasing -Wstrict-prototypes -Wno-semicolon-before-method-body -Wunguarded-availability @/Users/runner/work/eqplayer-ios/eqplayer-ios/build/Build/Intermediates.noindex/EQPlayer.build/Release-iphoneos/EQPlayer.build/Objects-normal/arm64/e6072d4f65d7061329687fe24e3d63a7-common-args.resp -MMD -MT dependencies -MF /Users/runner/work/eqplayer-ios/eqplayer-ios/build/Build/Intermediates.noindex/EQPlayer.build/Release-iphoneos/EQPlayer.build/Objects-normal/arm64/LibraryViewController.d --serialize-diagnostics /Users/runner/work/eqplayer-ios/eqplayer-ios/build/Build/Intermediates.noindex/EQPlayer.build/Release-iphoneos/EQPlayer.build/Objects-normal/arm64/LibraryViewController.dia -c /Users/runner/work/eqplayer-ios/eqplayer-ios/Sources/LibraryViewController.m -o /Users/runner/work/eqplayer-ios/eqplayer-ios/build/Build/Intermediates.noindex/EQPlayer.build/Release-iphoneos/EQPlayer.build/Objects-normal/arm64/LibraryViewController.o
+
+PrecompileModule /Users/runner/work/eqplayer-ios/eqplayer-ios/build/Build/Intermediates.noindex/ExplicitPrecompiledModules/_AvailabilityInternal-2JNVQB6UZ60JGSCOSHLHR5R6Q.scan
+    cd /
+    builtin-precompileModule /Users/runner/work/eqplayer-ios/eqplayer-ios/build/Build/Intermediates.noindex/ExplicitPrecompiledModules/_AvailabilityInternal-2JNVQB6UZ60JGSCOSHLHR5R6Q.scan
+
+PrecompileModule /Users/runner/work/eqplayer-ios/eqplayer-ios/build/Build/Intermediates.noindex/ExplicitPrecompiledModules/_Builtin_float-E7TW6B175DFXOOBK9418WTVCO.scan
+    cd /
+    builtin-precompileModule /Users/runner/work/eqplayer-ios/eqplayer-ios/build/Build/Intermediates.noindex/ExplicitPrecompiledModules/_Builtin_float-E7TW6B175DFXOOBK9418WTVCO.scan
+
+PrecompileModule /Users/runner/work/eqplayer-ios/eqplayer-ios/build/Build/Intermediates.noindex/ExplicitPrecompiledModules/_Builtin_stdbool-517KUP6R2WPNUPWXNFSIB7T2R.scan
+    cd /
+    builtin-precompileModule /Users/runner/work/eqplayer-ios/eqplayer-ios/build/Build/Intermediates.noindex/ExplicitPrecompiledModules/_Builtin_stdbool-517KUP6R2WPNUPWXNFSIB7T2R.scan
+
+PrecompileModule /Users/runner/work/eqplayer-ios/eqplayer-ios/build/Build/Intermediates.noindex/ExplicitPrecompiledModules/_Builtin_stdarg-EWV75TIZY2JW890UO55GLLLO7.scan
+    cd /
+    builtin-precompileModule /Users/runner/work/eqplayer-ios/eqplayer-ios/build/Build/Intermediates.noindex/ExplicitPrecompiledModules/_Builtin_stdarg-EWV75TIZY2JW890UO55GLLLO7.scan
+
+PrecompileModule /Users/runner/work/eqplayer-ios/eqplayer-ios/build/Build/Intermediates.noindex/ExplicitPrecompiledModules/ptrcheck-1M7PC7F9WDIEJ69TK7T4MPTKZ.scan
+    cd /
+    builtin-precompileModule /Users/runner/work/eqplayer-ios/eqplayer-ios/build/Build/Intermediates.noindex/ExplicitPrecompiledModules/ptrcheck-1M7PC7F9WDIEJ69TK7T4MPTKZ.scan
+
+PrecompileModule /Users/runner/work/eqplayer-ios/eqplayer-ios/build/Build/Intermediates.noindex/ExplicitPrecompiledModules/_Builtin_stddef-5WKECNABUTMS1VJJAFGNNI4IB.scan
+    cd /
+    builtin-precompileModule /Users/runner/work/eqplayer-ios/eqplayer-ios/build/Build/Intermediates.noindex/ExplicitPrecompiledModules/_Builtin_stddef-5WKECNABUTMS1VJJAFGNNI4IB.scan
+
+PrecompileModule /Users/runner/work/eqplayer-ios/eqplayer-ios/build/Build/Intermediates.noindex/ExplicitPrecompiledModules/_DarwinFoundation1-5W1F4WDL60JUJKIXO0LY4I0NK.scan
+    cd /
+    builtin-precompileModule /Users/runner/work/eqplayer-ios/eqplayer-ios/build/Build/Intermediates.noindex/ExplicitPrecompiledModules/_DarwinFoundation1-5W1F4WDL60JUJKIXO0LY4I0NK.scan
+
+PrecompileModule /Users/runner/work/eqplayer-ios/eqplayer-ios/build/Build/Intermediates.noindex/ExplicitPrecompiledModules/ptrauth-EJBNQ2DLV7J4FG87Q47YUI01K.scan
+    cd /
+    builtin-precompileModule /Users/runner/work/eqplayer-ios/eqplayer-ios/build/Build/Intermediates.noindex/ExplicitPrecompiledModules/ptrauth-EJBNQ2DLV7J4FG87Q47YUI01K.scan
+
+ScanDependencies /Users/runner/work/eqplayer-ios/eqplayer-ios/build/Build/Intermediates.noindex/EQPlayer.build/Release-iphoneos/EQPlayer.build/Objects-normal/arm64/AppDelegate.o /Users/runner/work/eqplayer-ios/eqplayer-ios/Sources/AppDelegate.m normal arm64 objective-c com.apple.compilers.llvm.clang.1_0.compiler (in target 'EQPlayer' from project 'EQPlayer')
+    cd /Users/runner/work/eqplayer-ios/eqplayer-ios
+    
+    Using response file: /Users/runner/work/eqplayer-ios/eqplayer-ios/build/Build/Intermediates.noindex/EQPlayer.build/Release-iphoneos/EQPlayer.build/Objects-normal/arm64/e6072d4f65d7061329687fe24e3d63a7-common-args.resp
+    
+    builtin-ScanDependencies -o /Users/runner/work/eqplayer-ios/eqplayer-ios/build/Build/Intermediates.noindex/EQPlayer.build/Release-iphoneos/EQPlayer.build/Objects-normal/arm64/AppDelegate.o.scan -- /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang -x objective-c -ivfsstatcache /Users/runner/work/eqplayer-ios/eqplayer-ios/build/SDKStatCaches.noindex/iphoneos26.5-23F81a-688ef53f1462e2c8f657fdc38a81448fee66e23052a0157c865c76b268046726.sdkstatcache -target arm64-apple-ios14.0 -fmessage-length\=0 -fdiagnostics-show-note-include-stack -fmacro-backtrace-limit\=0 -fno-color-diagnostics -fmodules-prune-interval\=86400 -fmodules-prune-after\=345600 -fbuild-session-file\=/Users/runner/work/eqplayer-ios/eqplayer-ios/build/ModuleCache.noindex/Session.modulevalidation -fmodules-validate-once-per-build-session -Wnon-modular-include-in-framework-module -Werror\=non-modular-include-in-framework-module -Wno-trigraphs -Wno-missing-field-initializers -Wno-missing-prototypes -Werror\=return-type -Wdocumentation -Wunreachable-code -Wquoted-include-in-framework-header -Wno-implicit-atomic-properties -Werror\=deprecated-objc-isa-usage -Wno-objc-interface-ivars -Werror\=objc-root-class -Wno-arc-repeated-use-of-weak -Wimplicit-retain-self -Wduplicate-method-match -Wno-missing-braces -Wparentheses -Wswitch -Wunused-function -Wno-unused-label -Wno-unused-parameter -Wunused-variable -Wunused-value -Wempty-body -Wuninitialized -Wconditional-uninitialized -Wno-unknown-pragmas -Wno-shadow -Wno-four-char-constants -Wno-conversion -Wconstant-conversion -Wint-conversion -Wbool-conversion -Wenum-conversion -Wno-float-conversion -Wnon-literal-null-conversion -Wobjc-literal-conversion -Wshorten-64-to-32 -Wpointer-sign -Wno-newline-eof -Wno-selector -Wno-strict-selector-match -Wundeclared-selector -Wdeprecated-implementations -Wno-implicit-fallthrough -isysroot /Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS26.5.sdk -fstrict-aliasing -Wprotocol -Wdeprecated-declarations -Wno-sign-conversion -Winfinite-recursion -Wcomma -Wblock-capture-autoreleasing -Wstrict-prototypes -Wno-semicolon-before-method-body -Wunguarded-availability @/Users/runner/work/eqplayer-ios/eqplayer-ios/build/Build/Intermediates.noindex/EQPlayer.build/Release-iphoneos/EQPlayer.build/Objects-normal/arm64/e6072d4f65d7061329687fe24e3d63a7-common-args.resp -MMD -MT dependencies -MF /Users/runner/work/eqplayer-ios/eqplayer-ios/build/Build/Intermediates.noindex/EQPlayer.build/Release-iphoneos/EQPlayer.build/Objects-normal/arm64/AppDelegate.d --serialize-diagnostics /Users/runner/work/eqplayer-ios/eqplayer-ios/build/Build/Intermediates.noindex/EQPlayer.build/Release-iphoneos/EQPlayer.build/Objects-normal/arm64/AppDelegate.dia -c /Users/runner/work/eqplayer-ios/eqplayer-ios/Sources/AppDelegate.m -o /Users/runner/work/eqplayer-ios/eqplayer-ios/build/Build/Intermediates.noindex/EQPlayer.build/Release-iphoneos/EQPlayer.build/Objects-normal/arm64/AppDelegate.o
+
+PrecompileModule /Users/runner/work/eqplayer-ios/eqplayer-ios/build/Build/Intermediates.noindex/ExplicitPrecompiledModules/_Builtin_limits-2UREZ9RR3J235P1WEYHHKFXQF.scan
+    cd /
+    builtin-precompileModule /Users/runner/work/eqplayer-ios/eqplayer-ios/build/Build/Intermediates.noindex/ExplicitPrecompiledModules/_Builtin_limits-2UREZ9RR3J235P1WEYHHKFXQF.scan
+
+PrecompileModule /Users/runner/work/eqplayer-ios/eqplayer-ios/build/Build/Intermediates.noindex/ExplicitPrecompiledModules/_DarwinFoundation2-EF3UGT9S5AXQTF9P8PQVB05BK.scan
+    cd /
+    builtin-precompileModule /Users/runner/work/eqplayer-ios/eqplayer-ios/build/Build/Intermediates.noindex/ExplicitPrecompiledModules/_DarwinFoundation2-EF3UGT9S5AXQTF9P8PQVB05BK.scan
+
+PrecompileModule /Users/runner/work/eqplayer-ios/eqplayer-ios/build/Build/Intermediates.noindex/ExplicitPrecompiledModules/_Builtin_tgmath-5XNNQR47KRC0PJZG8BEB9QR9M.scan
+    cd /
+    builtin-precompileModule /Users/runner/work/eqplayer-ios/eqplayer-ios/build/Build/Intermediates.noindex/ExplicitPrecompiledModules/_Builtin_tgmath-5XNNQR47KRC0PJZG8BEB9QR9M.scan
+
+PrecompileModule /Users/runner/work/eqplayer-ios/eqplayer-ios/build/Build/Intermediates.noindex/ExplicitPrecompiledModules/_Builtin_stdint-57P4BYGG0090L2W0AA8LBH0W3.scan
+    cd /
+    builtin-precompileModule /Users/runner/work/eqplayer-ios/eqplayer-ios/build/Build/Intermediates.noindex/ExplicitPrecompiledModules/_Builtin_stdint-57P4BYGG0090L2W0AA8LBH0W3.scan
+
+PrecompileModule /Users/runner/work/eqplayer-ios/eqplayer-ios/build/Build/Intermediates.noindex/ExplicitPrecompiledModules/_DarwinFoundation3-2WHWLI9M1BRKVT8PPZ7T3BUJB.scan
+    cd /
+    builtin-precompileModule /Users/runner/work/eqplayer-ios/eqplayer-ios/build/Build/Intermediates.noindex/ExplicitPrecompiledModules/_DarwinFoundation3-2WHWLI9M1BRKVT8PPZ7T3BUJB.scan
+
+PrecompileModule /Users/runner/work/eqplayer-ios/eqplayer-ios/build/Build/Intermediates.noindex/ExplicitPrecompiledModules/_Builtin_intrinsics-7JT4V5GR6GJWZB64WHA28NKC2.scan
+    cd /
+    builtin-precompileModule /Users/runner/work/eqplayer-ios/eqplayer-ios/build/Build/Intermediates.noindex/ExplicitPrecompiledModules/_Builtin_intrinsics-7JT4V5GR6GJWZB64WHA28NKC2.scan
+
+PrecompileModule /Users/runner/work/eqplayer-ios/eqplayer-ios/build/Build/Intermediates.noindex/ExplicitPrecompiledModules/_Builtin_inttypes-2A40S71AHVLUD9QVQLNXWQ1T2.scan
+    cd /
+    builtin-precompileModule /Users/runner/work/eqplayer-ios/eqplayer-ios/build/Build/Intermediates.noindex/ExplicitPrecompiledModules/_Builtin_inttypes-2A40S71AHVLUD9QVQLNXWQ1T2.scan
+
+PrecompileModule /Users/runner/work/eqplayer-ios/eqplayer-ios/build/Build/Intermediates.noindex/ExplicitPrecompiledModules/Darwin-63JG37DDSOZAHC34AVOYNR317.scan
+    cd /
+    builtin-precompileModule /Users/runner/work/eqplayer-ios/eqplayer-ios/build/Build/Intermediates.noindex/ExplicitPrecompiledModules/Darwin-63JG37DDSOZAHC34AVOYNR317.scan
+
+PrecompileModule /Users/runner/work/eqplayer-ios/eqplayer-ios/build/Build/Intermediates.noindex/ExplicitPrecompiledModules/simd-ACPXD5NJKK8SURYLWJCHLX5KF.scan
+    cd /
+    builtin-precompileModule /Users/runner/work/eqplayer-ios/eqplayer-ios/build/Build/Intermediates.noindex/ExplicitPrecompiledModules/simd-ACPXD5NJKK8SURYLWJCHLX5KF.scan
+
+PrecompileModule /Users/runner/work/eqplayer-ios/eqplayer-ios/build/Build/Intermediates.noindex/ExplicitPrecompiledModules/ObjectiveC-5FHHNOXXQ8WJAD2HV95F2PV6U.scan
+    cd /
+    builtin-precompileModule /Users/runner/work/eqplayer-ios/eqplayer-ios/build/Build/Intermediates.noindex/ExplicitPrecompiledModules/ObjectiveC-5FHHNOXXQ8WJAD2HV95F2PV6U.scan
+
+PrecompileModule /Users/runner/work/eqplayer-ios/eqplayer-ios/build/Build/Intermediates.noindex/ExplicitPrecompiledModules/os_object-4SIH0C85APTE6WM4CQFPAMFRM.scan
+    cd /
+    builtin-precompileModule /Users/runner/work/eqplayer-ios/eqplayer-ios/build/Build/Intermediates.noindex/ExplicitPrecompiledModules/os_object-4SIH0C85APTE6WM4CQFPAMFRM.scan
+
+PrecompileModule /Users/runner/work/eqplayer-ios/eqplayer-ios/build/Build/Intermediates.noindex/ExplicitPrecompiledModules/os_workgroup-EZ23IT9LSPO7E6Z9Q2XN7OF73.scan
+    cd /
+    builtin-precompileModule /Users/runner/work/eqplayer-ios/eqplayer-ios/build/Build/Intermediates.noindex/ExplicitPrecompiledModules/os_workgroup-EZ23IT9LSPO7E6Z9Q2XN7OF73.scan
+
+PrecompileModule /Users/runner/work/eqplayer-ios/eqplayer-ios/build/Build/Intermediates.noindex/ExplicitPrecompiledModules/Dispatch-55SJTHHV6U9E2FMWNR2TAR5F3.scan
+    cd /
+    builtin-precompileModule /Users/runner/work/eqplayer-ios/eqplayer-ios/build/Build/Intermediates.noindex/ExplicitPrecompiledModules/Dispatch-55SJTHHV6U9E2FMWNR2TAR5F3.scan
+
+PrecompileModule /Users/runner/work/eqplayer-ios/eqplayer-ios/build/Build/Intermediates.noindex/ExplicitPrecompiledModules/dnssd-12XPMOV1ZEEFC2M5D88XX5R8E.scan
+    cd /
+    builtin-precompileModule /Users/runner/work/eqplayer-ios/eqplayer-ios/build/Build/Intermediates.noindex/ExplicitPrecompiledModules/dnssd-12XPMOV1ZEEFC2M5D88XX5R8E.scan
+
+PrecompileModule /Users/runner/work/eqplayer-ios/eqplayer-ios/build/Build/Intermediates.noindex/ExplicitPrecompiledModules/CoreFoundation-608B4BQUFBVXRSPAD9BP6BEUT.scan
+    cd /
+    builtin-precompileModule /Users/runner/work/eqplayer-ios/eqplayer-ios/build/Build/Intermediates.noindex/ExplicitPrecompiledModules/CoreFoundation-608B4BQUFBVXRSPAD9BP6BEUT.scan
+
+PrecompileModule /Users/runner/work/eqplayer-ios/eqplayer-ios/build/Build/Intermediates.noindex/ExplicitPrecompiledModules/XPC-1VV6UYHSMEJPZXZ80LEOPATXC.scan
+    cd /
+    builtin-precompileModule /Users/runner/work/eqplayer-ios/eqplayer-ios/build/Build/Intermediates.noindex/ExplicitPrecompiledModules/XPC-1VV6UYHSMEJPZXZ80LEOPATXC.scan
+
+PrecompileModule /Users/runner/work/eqplayer-ios/eqplayer-ios/build/Build/Intermediates.noindex/ExplicitPrecompiledModules/Security-3QZ2VL4UAPWCCH7VMQBZMCNQU.scan
+    cd /
+    builtin-precompileModule /Users/runner/work/eqplayer-ios/eqplayer-ios/build/Build/Intermediates.noindex/ExplicitPrecompiledModules/Security-3QZ2VL4UAPWCCH7VMQBZMCNQU.scan
+
+PrecompileModule /Users/runner/work/eqplayer-ios/eqplayer-ios/build/Build/Intermediates.noindex/ExplicitPrecompiledModules/CFNetwork-E6RKE4JKZYMSYEKF8KB82YWBE.scan
+    cd /
+    builtin-precompileModule /Users/runner/work/eqplayer-ios/eqplayer-ios/build/Build/Intermediates.noindex/ExplicitPrecompiledModules/CFNetwork-E6RKE4JKZYMSYEKF8KB82YWBE.scan
+
+PrecompileModule /Users/runner/work/eqplayer-ios/eqplayer-ios/build/Build/Intermediates.noindex/ExplicitPrecompiledModules/CoreGraphics-AUH90V2JGFEMAHDR66L2RECEO.scan
+    cd /
+    builtin-precompileModule /Users/runner/work/eqplayer-ios/eqplayer-ios/build/Build/Intermediates.noindex/ExplicitPrecompiledModules/CoreGraphics-AUH90V2JGFEMAHDR66L2RECEO.scan
+
+PrecompileModule /Users/runner/work/eqplayer-ios/eqplayer-ios/build/Build/Intermediates.noindex/ExplicitPrecompiledModules/CoreAudioTypes-CSNGGIA8SNY737WTWNDBOLIE3.scan
+    cd /
+    builtin-precompileModule /Users/runner/work/eqplayer-ios/eqplayer-ios/build/Build/Intermediates.noindex/ExplicitPrecompiledModules/CoreAudioTypes-CSNGGIA8SNY737WTWNDBOLIE3.scan
+
+PrecompileModule /Users/runner/work/eqplayer-ios/eqplayer-ios/build/Build/Intermediates.noindex/ExplicitPrecompiledModules/Foundation-1MNJ7Y4IQUG5PBFQZ4DYL1IF5.scan
+    cd /
+    builtin-precompileModule /Users/runner/work/eqplayer-ios/eqplayer-ios/build/Build/Intermediates.noindex/ExplicitPrecompiledModules/Foundation-1MNJ7Y4IQUG5PBFQZ4DYL1IF5.scan
+
+PrecompileModule /Users/runner/work/eqplayer-ios/eqplayer-ios/build/Build/Intermediates.noindex/ExplicitPrecompiledModules/CoreAudio-46F5J13UZ7HFCC8ZYMGGMD0KD.scan
+    cd /
+    builtin-precompileModule /Users/runner/work/eqplayer-ios/eqplayer-ios/build/Build/Intermediates.noindex/ExplicitPrecompiledModules/CoreAudio-46F5J13UZ7HFCC8ZYMGGMD0KD.scan
+
+PrecompileModule /Users/runner/work/eqplayer-ios/eqplayer-ios/build/Build/Intermediates.noindex/ExplicitPrecompiledModules/ImageIO-8MWUE7FQBZEZ73MGB15OHGFRH.scan
+    cd /
+    builtin-precompileModule /Users/runner/work/eqplayer-ios/eqplayer-ios/build/Build/Intermediates.noindex/ExplicitPrecompiledModules/ImageIO-8MWUE7FQBZEZ73MGB15OHGFRH.scan
+
+PrecompileModule /Users/runner/work/eqplayer-ios/eqplayer-ios/build/Build/Intermediates.noindex/ExplicitPrecompiledModules/CoreText-BW0WKYT8YNMA7O322ZBL4ZPGO.scan
+    cd /
+    builtin-precompileModule /Users/runner/work/eqplayer-ios/eqplayer-ios/build/Build/Intermediates.noindex/ExplicitPrecompiledModules/CoreText-BW0WKYT8YNMA7O322ZBL4ZPGO.scan
+
+PrecompileModule /Users/runner/work/eqplayer-ios/eqplayer-ios/build/Build/Intermediates.noindex/ExplicitPrecompiledModules/UserNotifications-2Y5MZDG2JPA5EFT9W00Z35TM6.scan
+    cd /
+    builtin-precompileModule /Users/runner/work/eqplayer-ios/eqplayer-ios/build/Build/Intermediates.noindex/ExplicitPrecompiledModules/UserNotifications-2Y5MZDG2JPA5EFT9W00Z35TM6.scan
+
+PrecompileModule /Users/runner/work/eqplayer-ios/eqplayer-ios/build/Build/Intermediates.noindex/ExplicitPrecompiledModules/Symbols-7INCFCJFXNWCV3NZISKXJPM33.scan
+    cd /
+    builtin-precompileModule /Users/runner/work/eqplayer-ios/eqplayer-ios/build/Build/Intermediates.noindex/ExplicitPrecompiledModules/Symbols-7INCFCJFXNWCV3NZISKXJPM33.scan
+
+PrecompileModule /Users/runner/work/eqplayer-ios/eqplayer-ios/build/Build/Intermediates.noindex/ExplicitPrecompiledModules/UniformTypeIdentifiers-CZXMYW8WBMSH24IIWNM76S7ZP.scan
+    cd /
+    builtin-precompileModule /Users/runner/work/eqplayer-ios/eqplayer-ios/build/Build/Intermediates.noindex/ExplicitPrecompiledModules/UniformTypeIdentifiers-CZXMYW8WBMSH24IIWNM76S7ZP.scan
+
+PrecompileModule /Users/runner/work/eqplayer-ios/eqplayer-ios/build/Build/Intermediates.noindex/ExplicitPrecompiledModules/IOSurface-48D09O1AVXF3YA4I7AEKZICGU.scan
+    cd /
+    builtin-precompileModule /Users/runner/work/eqplayer-ios/eqplayer-ios/build/Build/Intermediates.noindex/ExplicitPrecompiledModules/IOSurface-48D09O1AVXF3YA4I7AEKZICGU.scan
+
+PrecompileModule /Users/runner/work/eqplayer-ios/eqplayer-ios/build/Build/Intermediates.noindex/ExplicitPrecompiledModules/UIUtilities-B0U568JPM55ZH0SE5KKFRDO15.scan
+    cd /
+    builtin-precompileModule /Users/runner/work/eqplayer-ios/eqplayer-ios/build/Build/Intermediates.noindex/ExplicitPrecompiledModules/UIUtilities-B0U568JPM55ZH0SE5KKFRDO15.scan
+
+PrecompileModule /Users/runner/work/eqplayer-ios/eqplayer-ios/build/Build/Intermediates.noindex/ExplicitPrecompiledModules/Metal-2OK3QP6RINMM23C731L9XM76S.scan
+    cd /
+    builtin-precompileModule /Users/runner/work/eqplayer-ios/eqplayer-ios/build/Build/Intermediates.noindex/ExplicitPrecompiledModules/Metal-2OK3QP6RINMM23C731L9XM76S.scan
+
+PrecompileModule /Users/runner/work/eqplayer-ios/eqplayer-ios/build/Build/Intermediates.noindex/ExplicitPrecompiledModules/OpenGLES-9LE4385KM412WBXJ5V3BUDLUL.scan
+    cd /
+    builtin-precompileModule /Users/runner/work/eqplayer-ios/eqplayer-ios/build/Build/Intermediates.noindex/ExplicitPrecompiledModules/OpenGLES-9LE4385KM412WBXJ5V3BUDLUL.scan
+
+PrecompileModule /Users/runner/work/eqplayer-ios/eqplayer-ios/build/Build/Intermediates.noindex/ExplicitPrecompiledModules/FileProvider-12T5POL33QL0R5U2D846EVBFC.scan
+    cd /
+    builtin-precompileModule /Users/runner/work/eqplayer-ios/eqplayer-ios/build/Build/Intermediates.noindex/ExplicitPrecompiledModules/FileProvider-12T5POL33QL0R5U2D846EVBFC.scan
+
+PrecompileModule /Users/runner/work/eqplayer-ios/eqplayer-ios/build/Build/Intermediates.noindex/ExplicitPrecompiledModules/CoreMIDI-6APH7LVALG5UE66PHXO0HYZA4.scan
+    cd /
+    builtin-precompileModule /Users/runner/work/eqplayer-ios/eqplayer-ios/build/Build/Intermediates.noindex/ExplicitPrecompiledModules/CoreMIDI-6APH7LVALG5UE66PHXO0HYZA4.scan
+
+PrecompileModule /Users/runner/work/eqplayer-ios/eqplayer-ios/build/Build/Intermediates.noindex/ExplicitPrecompiledModules/CoreVideo-1Z16INGXSAWIMJN5CABL1HZ7H.scan
+    cd /
+    builtin-precompileModule /Users/runner/work/eqplayer-ios/eqplayer-ios/build/Build/Intermediates.noindex/ExplicitPrecompiledModules/CoreVideo-1Z16INGXSAWIMJN5CABL1HZ7H.scan
+
+PrecompileModule /Users/runner/work/eqplayer-ios/eqplayer-ios/build/Build/Intermediates.noindex/ExplicitPrecompiledModules/Network-4T4CVRYS2DETY37U88ISKWL25.scan
+    cd /
+    builtin-precompileModule /Users/runner/work/eqplayer-ios/eqplayer-ios/build/Build/Intermediates.noindex/ExplicitPrecompiledModules/Network-4T4CVRYS2DETY37U88ISKWL25.scan
+
+PrecompileModule /Users/runner/work/eqplayer-ios/eqplayer-ios/build/Build/Intermediates.noindex/ExplicitPrecompiledModules/QuartzCore-8WAFXCNN00A1GLY8IVBBSJ370.scan
+    cd /
+    builtin-precompileModule /Users/runner/work/eqplayer-ios/eqplayer-ios/build/Build/Intermediates.noindex/ExplicitPrecompiledModules/QuartzCore-8WAFXCNN00A1GLY8IVBBSJ370.scan
+
+PrecompileModule /Users/runner/work/eqplayer-ios/eqplayer-ios/build/Build/Intermediates.noindex/ExplicitPrecompiledModules/AudioToolbox-9LBNFFZ8VP3DEL3PRVYA1EBJ5.scan
+    cd /
+    builtin-precompileModule /Users/runner/work/eqplayer-ios/eqplayer-ios/build/Build/Intermediates.noindex/ExplicitPrecompiledModules/AudioToolbox-9LBNFFZ8VP3DEL3PRVYA1EBJ5.scan
+
+PrecompileModule /Users/runner/work/eqplayer-ios/eqplayer-ios/build/Build/Intermediates.noindex/ExplicitPrecompiledModules/AVRouting-2B3XFNAPAA1EAYFQCWVNANGE5.scan
+    cd /
+    builtin-precompileModule /Users/runner/work/eqplayer-ios/eqplayer-ios/build/Build/Intermediates.noindex/ExplicitPrecompiledModules/AVRouting-2B3XFNAPAA1EAYFQCWVNANGE5.scan
+
+PrecompileModule /Users/runner/work/eqplayer-ios/eqplayer-ios/build/Build/Intermediates.noindex/ExplicitPrecompiledModules/CoreImage-3O0V2648TM6YOMVXXZJUFTN15.scan
+    cd /
+    builtin-precompileModule /Users/runner/work/eqplayer-ios/eqplayer-ios/build/Build/Intermediates.noindex/ExplicitPrecompiledModules/CoreImage-3O0V2648TM6YOMVXXZJUFTN15.scan
+
+PrecompileModule /Users/runner/work/eqplayer-ios/eqplayer-ios/build/Build/Intermediates.noindex/ExplicitPrecompiledModules/CoreMedia-PTNBEOJNTECKD50YMFEKH2SU.scan
+    cd /
+    builtin-precompileModule /Users/runner/work/eqplayer-ios/eqplayer-ios/build/Build/Intermediates.noindex/ExplicitPrecompiledModules/CoreMedia-PTNBEOJNTECKD50YMFEKH2SU.scan
+
+PrecompileModule /Users/runner/work/eqplayer-ios/eqplayer-ios/build/Build/Intermediates.noindex/ExplicitPrecompiledModules/UIKit-B0U20HSF9IO2WAUUUPOWU07CJ.scan
+    cd /
+    builtin-precompileModule /Users/runner/work/eqplayer-ios/eqplayer-ios/build/Build/Intermediates.noindex/ExplicitPrecompiledModules/UIKit-B0U20HSF9IO2WAUUUPOWU07CJ.scan
+
+PrecompileModule /Users/runner/work/eqplayer-ios/eqplayer-ios/build/Build/Intermediates.noindex/ExplicitPrecompiledModules/MediaToolbox-4A38QRLZ26MT2UZO708EGE1JA.scan
+    cd /
+    builtin-precompileModule /Users/runner/work/eqplayer-ios/eqplayer-ios/build/Build/Intermediates.noindex/ExplicitPrecompiledModules/MediaToolbox-4A38QRLZ26MT2UZO708EGE1JA.scan
+
+PrecompileModule /Users/runner/work/eqplayer-ios/eqplayer-ios/build/Build/Intermediates.noindex/ExplicitPrecompiledModules/AVFAudio-E07QFN9BVGUGUIP09VF8S0XY1.scan
+    cd /
+    builtin-precompileModule /Users/runner/work/eqplayer-ios/eqplayer-ios/build/Build/Intermediates.noindex/ExplicitPrecompiledModules/AVFAudio-E07QFN9BVGUGUIP09VF8S0XY1.scan
+
+PrecompileModule /Users/runner/work/eqplayer-ios/eqplayer-ios/build/Build/Intermediates.noindex/ExplicitPrecompiledModules/AVFoundation-30VC80CZUIUXHCJDZZ88WI2TW.scan
+    cd /
+    builtin-precompileModule /Users/runner/work/eqplayer-ios/eqplayer-ios/build/Build/Intermediates.noindex/ExplicitPrecompiledModules/AVFoundation-30VC80CZUIUXHCJDZZ88WI2TW.scan
+
+CompileC /Users/runner/work/eqplayer-ios/eqplayer-ios/build/Build/Intermediates.noindex/EQPlayer.build/Release-iphoneos/EQPlayer.build/Objects-normal/arm64/main.o /Users/runner/work/eqplayer-ios/eqplayer-ios/Sources/main.m normal arm64 objective-c com.apple.compilers.llvm.clang.1_0.compiler (in target 'EQPlayer' from project 'EQPlayer')
+    cd /Users/runner/work/eqplayer-ios/eqplayer-ios
+    
+    Using response file: /Users/runner/work/eqplayer-ios/eqplayer-ios/build/Build/Intermediates.noindex/EQPlayer.build/Release-iphoneos/EQPlayer.build/Objects-normal/arm64/e6072d4f65d7061329687fe24e3d63a7-common-args.resp
+    
+    /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang -x objective-c -ivfsstatcache /Users/runner/work/eqplayer-ios/eqplayer-ios/build/SDKStatCaches.noindex/iphoneos26.5-23F81a-688ef53f1462e2c8f657fdc38a81448fee66e23052a0157c865c76b268046726.sdkstatcache -target arm64-apple-ios14.0 -fmessage-length\=0 -fdiagnostics-show-note-include-stack -fmacro-backtrace-limit\=0 -fno-color-diagnostics -fmodules-prune-interval\=86400 -fmodules-prune-after\=345600 -fbuild-session-file\=/Users/runner/work/eqplayer-ios/eqplayer-ios/build/ModuleCache.noindex/Session.modulevalidation -fmodules-validate-once-per-build-session -Wnon-modular-include-in-framework-module -Werror\=non-modular-include-in-framework-module -Wno-trigraphs -Wno-missing-field-initializers -Wno-missing-prototypes -Werror\=return-type -Wdocumentation -Wunreachable-code -Wquoted-include-in-framework-header -Wno-implicit-atomic-properties -Werror\=deprecated-objc-isa-usage -Wno-objc-interface-ivars -Werror\=objc-root-class -Wno-arc-repeated-use-of-weak -Wimplicit-retain-self -Wduplicate-method-match -Wno-missing-braces -Wparentheses -Wswitch -Wunused-function -Wno-unused-label -Wno-unused-parameter -Wunused-variable -Wunused-value -Wempty-body -Wuninitialized -Wconditional-uninitialized -Wno-unknown-pragmas -Wno-shadow -Wno-four-char-constants -Wno-conversion -Wconstant-conversion -Wint-conversion -Wbool-conversion -Wenum-conversion -Wno-float-conversion -Wnon-literal-null-conversion -Wobjc-literal-conversion -Wshorten-64-to-32 -Wpointer-sign -Wno-newline-eof -Wno-selector -Wno-strict-selector-match -Wundeclared-selector -Wdeprecated-implementations -Wno-implicit-fallthrough -isysroot /Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS26.5.sdk -fstrict-aliasing -Wprotocol -Wdeprecated-declarations -Wno-sign-conversion -Winfinite-recursion -Wcomma -Wblock-capture-autoreleasing -Wstrict-prototypes -Wno-semicolon-before-method-body -Wunguarded-availability @/Users/runner/work/eqplayer-ios/eqplayer-ios/build/Build/Intermediates.noindex/EQPlayer.build/Release-iphoneos/EQPlayer.build/Objects-normal/arm64/e6072d4f65d7061329687fe24e3d63a7-common-args.resp -MMD -MT dependencies -MF /Users/runner/work/eqplayer-ios/eqplayer-ios/build/Build/Intermediates.noindex/EQPlayer.build/Release-iphoneos/EQPlayer.build/Objects-normal/arm64/main.d --serialize-diagnostics /Users/runner/work/eqplayer-ios/eqplayer-ios/build/Build/Intermediates.noindex/EQPlayer.build/Release-iphoneos/EQPlayer.build/Objects-normal/arm64/main.dia -c /Users/runner/work/eqplayer-ios/eqplayer-ios/Sources/main.m -o /Users/runner/work/eqplayer-ios/eqplayer-ios/build/Build/Intermediates.noindex/EQPlayer.build/Release-iphoneos/EQPlayer.build/Objects-normal/arm64/main.o
+
+CompileC /Users/runner/work/eqplayer-ios/eqplayer-ios/build/Build/Intermediates.noindex/EQPlayer.build/Release-iphoneos/EQPlayer.build/Objects-normal/arm64/AppDelegate.o /Users/runner/work/eqplayer-ios/eqplayer-ios/Sources/AppDelegate.m normal arm64 objective-c com.apple.compilers.llvm.clang.1_0.compiler (in target 'EQPlayer' from project 'EQPlayer')
+    cd /Users/runner/work/eqplayer-ios/eqplayer-ios
+    
+    Using response file: /Users/runner/work/eqplayer-ios/eqplayer-ios/build/Build/Intermediates.noindex/EQPlayer.build/Release-iphoneos/EQPlayer.build/Objects-normal/arm64/e6072d4f65d7061329687fe24e3d63a7-common-args.resp
+    
+    /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang -x objective-c -ivfsstatcache /Users/runner/work/eqplayer-ios/eqplayer-ios/build/SDKStatCaches.noindex/iphoneos26.5-23F81a-688ef53f1462e2c8f657fdc38a81448fee66e23052a0157c865c76b268046726.sdkstatcache -target arm64-apple-ios14.0 -fmessage-length\=0 -fdiagnostics-show-note-include-stack -fmacro-backtrace-limit\=0 -fno-color-diagnostics -fmodules-prune-interval\=86400 -fmodules-prune-after\=345600 -fbuild-session-file\=/Users/runner/work/eqplayer-ios/eqplayer-ios/build/ModuleCache.noindex/Session.modulevalidation -fmodules-validate-once-per-build-session -Wnon-modular-include-in-framework-module -Werror\=non-modular-include-in-framework-module -Wno-trigraphs -Wno-missing-field-initializers -Wno-missing-prototypes -Werror\=return-type -Wdocumentation -Wunreachable-code -Wquoted-include-in-framework-header -Wno-implicit-atomic-properties -Werror\=deprecated-objc-isa-usage -Wno-objc-interface-ivars -Werror\=objc-root-class -Wno-arc-repeated-use-of-weak -Wimplicit-retain-self -Wduplicate-method-match -Wno-missing-braces -Wparentheses -Wswitch -Wunused-function -Wno-unused-label -Wno-unused-parameter -Wunused-variable -Wunused-value -Wempty-body -Wuninitialized -Wconditional-uninitialized -Wno-unknown-pragmas -Wno-shadow -Wno-four-char-constants -Wno-conversion -Wconstant-conversion -Wint-conversion -Wbool-conversion -Wenum-conversion -Wno-float-conversion -Wnon-literal-null-conversion -Wobjc-literal-conversion -Wshorten-64-to-32 -Wpointer-sign -Wno-newline-eof -Wno-selector -Wno-strict-selector-match -Wundeclared-selector -Wdeprecated-implementations -Wno-implicit-fallthrough -isysroot /Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS26.5.sdk -fstrict-aliasing -Wprotocol -Wdeprecated-declarations -Wno-sign-conversion -Winfinite-recursion -Wcomma -Wblock-capture-autoreleasing -Wstrict-prototypes -Wno-semicolon-before-method-body -Wunguarded-availability @/Users/runner/work/eqplayer-ios/eqplayer-ios/build/Build/Intermediates.noindex/EQPlayer.build/Release-iphoneos/EQPlayer.build/Objects-normal/arm64/e6072d4f65d7061329687fe24e3d63a7-common-args.resp -MMD -MT dependencies -MF /Users/runner/work/eqplayer-ios/eqplayer-ios/build/Build/Intermediates.noindex/EQPlayer.build/Release-iphoneos/EQPlayer.build/Objects-normal/arm64/AppDelegate.d --serialize-diagnostics /Users/runner/work/eqplayer-ios/eqplayer-ios/build/Build/Intermediates.noindex/EQPlayer.build/Release-iphoneos/EQPlayer.build/Objects-normal/arm64/AppDelegate.dia -c /Users/runner/work/eqplayer-ios/eqplayer-ios/Sources/AppDelegate.m -o /Users/runner/work/eqplayer-ios/eqplayer-ios/build/Build/Intermediates.noindex/EQPlayer.build/Release-iphoneos/EQPlayer.build/Objects-normal/arm64/AppDelegate.o
+
+PrecompileModule /Users/runner/work/eqplayer-ios/eqplayer-ios/build/Build/Intermediates.noindex/ExplicitPrecompiledModules/MediaPlayer-8SFY592ZI2RQZLH4UXFLB040R.scan
+    cd /
+    builtin-precompileModule /Users/runner/work/eqplayer-ios/eqplayer-ios/build/Build/Intermediates.noindex/ExplicitPrecompiledModules/MediaPlayer-8SFY592ZI2RQZLH4UXFLB040R.scan
+
+CompileC /Users/runner/work/eqplayer-ios/eqplayer-ios/build/Build/Intermediates.noindex/EQPlayer.build/Release-iphoneos/EQPlayer.build/Objects-normal/arm64/ViewController.o /Users/runner/work/eqplayer-ios/eqplayer-ios/Sources/ViewController.m normal arm64 objective-c com.apple.compilers.llvm.clang.1_0.compiler (in target 'EQPlayer' from project 'EQPlayer')
+    cd /Users/runner/work/eqplayer-ios/eqplayer-ios
+    
+    Using response file: /Users/runner/work/eqplayer-ios/eqplayer-ios/build/Build/Intermediates.noindex/EQPlayer.build/Release-iphoneos/EQPlayer.build/Objects-normal/arm64/e6072d4f65d7061329687fe24e3d63a7-common-args.resp
+    
+    /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang -x objective-c -ivfsstatcache /Users/runner/work/eqplayer-ios/eqplayer-ios/build/SDKStatCaches.noindex/iphoneos26.5-23F81a-688ef53f1462e2c8f657fdc38a81448fee66e23052a0157c865c76b268046726.sdkstatcache -target arm64-apple-ios14.0 -fmessage-length\=0 -fdiagnostics-show-note-include-stack -fmacro-backtrace-limit\=0 -fno-color-diagnostics -fmodules-prune-interval\=86400 -fmodules-prune-after\=345600 -fbuild-session-file\=/Users/runner/work/eqplayer-ios/eqplayer-ios/build/ModuleCache.noindex/Session.modulevalidation -fmodules-validate-once-per-build-session -Wnon-modular-include-in-framework-module -Werror\=non-modular-include-in-framework-module -Wno-trigraphs -Wno-missing-field-initializers -Wno-missing-prototypes -Werror\=return-type -Wdocumentation -Wunreachable-code -Wquoted-include-in-framework-header -Wno-implicit-atomic-properties -Werror\=deprecated-objc-isa-usage -Wno-objc-interface-ivars -Werror\=objc-root-class -Wno-arc-repeated-use-of-weak -Wimplicit-retain-self -Wduplicate-method-match -Wno-missing-braces -Wparentheses -Wswitch -Wunused-function -Wno-unused-label -Wno-unused-parameter -Wunused-variable -Wunused-value -Wempty-body -Wuninitialized -Wconditional-uninitialized -Wno-unknown-pragmas -Wno-shadow -Wno-four-char-constants -Wno-conversion -Wconstant-conversion -Wint-conversion -Wbool-conversion -Wenum-conversion -Wno-float-conversion -Wnon-literal-null-conversion -Wobjc-literal-conversion -Wshorten-64-to-32 -Wpointer-sign -Wno-newline-eof -Wno-selector -Wno-strict-selector-match -Wundeclared-selector -Wdeprecated-implementations -Wno-implicit-fallthrough -isysroot /Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS26.5.sdk -fstrict-aliasing -Wprotocol -Wdeprecated-declarations -Wno-sign-conversion -Winfinite-recursion -Wcomma -Wblock-capture-autoreleasing -Wstrict-prototypes -Wno-semicolon-before-method-body -Wunguarded-availability @/Users/runner/work/eqplayer-ios/eqplayer-ios/build/Build/Intermediates.noindex/EQPlayer.build/Release-iphoneos/EQPlayer.build/Objects-normal/arm64/e6072d4f65d7061329687fe24e3d63a7-common-args.resp -MMD -MT dependencies -MF /Users/runner/work/eqplayer-ios/eqplayer-ios/build/Build/Intermediates.noindex/EQPlayer.build/Release-iphoneos/EQPlayer.build/Objects-normal/arm64/ViewController.d --serialize-diagnostics /Users/runner/work/eqplayer-ios/eqplayer-ios/build/Build/Intermediates.noindex/EQPlayer.build/Release-iphoneos/EQPlayer.build/Objects-normal/arm64/ViewController.dia -c /Users/runner/work/eqplayer-ios/eqplayer-ios/Sources/ViewController.m -o /Users/runner/work/eqplayer-ios/eqplayer-ios/build/Build/Intermediates.noindex/EQPlayer.build/Release-iphoneos/EQPlayer.build/Objects-normal/arm64/ViewController.o
+/Users/runner/work/eqplayer-ios/eqplayer-ios/Sources/ViewController.m:742:72: error: use of undeclared identifier 'UIAlertActionDefault'; did you mean 'UIAlertActionStyleDefault'?
+  742 |     [alert addAction:[UIAlertAction actionWithTitle:@"知道了" style:UIAlertActionDefault handler:nil]];
+      |                                                                     ^~~~~~~~~~~~~~~~~~~~
+      |                                                                     UIAlertActionStyleDefault
+In module 'UIKit' imported from /Users/runner/work/eqplayer-ios/eqplayer-ios/Sources/ViewController.h:1:
+/Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS26.5.sdk/System/Library/Frameworks/UIKit.framework/Headers/UIAlertController.h:16:5: note: 'UIAlertActionStyleDefault' declared here
+   16 |     UIAlertActionStyleDefault = 0,
+      |     ^
+1 error generated.
+Failed frontend command:
+/Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang -cc1 -Wundef-prefix\=TARGET_OS_ -fdiagnostics-show-note-include-stack -fmacro-backtrace-limit\=0 -ferror-limit 19 -serialize-diagnostic-file /Users/runner/work/eqplayer-ios/eqplayer-ios/build/Build/Intermediates.noindex/EQPlayer.build/Release-iphoneos/EQPlayer.build/Objects-normal/arm64/ViewController.dia -Wdeprecated-objc-isa-usage -Werror\=deprecated-objc-isa-usage -Werror\=implicit-function-declaration -Wnon-modular-include-in-framework-module -Werror\=non-modular-include-in-framework-module -Wno-trigraphs -Wno-missing-field-initializers -Wno-missing-prototypes -Werror\=return-type -Wdocumentation -Wunreachable-code -Wquoted-include-in-framework-header -Wno-implicit-atomic-properties -Werror\=deprecated-objc-isa-usage -Wno-objc-interface-ivars -Werror\=objc-root-class -Wno-arc-repeated-use-of-weak -Wimplicit-retain-self -Wduplicate-method-match -Wno-missing-braces -Wparentheses -Wswitch -Wunused-function -Wno-unused-label -Wno-unused-parameter -Wunused-variable -Wunused-value -Wempty-body -Wuninitialized -Wconditional-uninitialized -Wno-unknown-pragmas -Wno-shadow -Wno-four-char-constants -Wno-conversion -Wconstant-conversion -Wint-conversion -Wbool-conversion -Wenum-conversion -Wno-float-conversion -Wnon-literal-null-conversion -Wobjc-literal-conversion -Wshorten-64-to-32 -Wpointer-sign -Wno-newline-eof -Wno-selector -Wno-strict-selector-match -Wundeclared-selector -Wdeprecated-implementations -Wno-implicit-fallthrough -Wprotocol -Wdeprecated-declarations -Wno-sign-conversion -Winfinite-recursion -Wcomma -Wblock-capture-autoreleasing -Wstrict-prototypes -Wno-semicolon-before-method-body -Wunguarded-availability -Wno-elaborated-enum-base -Wno-error\=allocator-wrappers -fmodule-map-file\=/Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/UIKit.framework/Modules/module.modulemap -fmodule-map-file\=/Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/UniformTypeIdentifiers.framework/Modules/module.modulemap -fmodule-map-file\=/Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/AVFoundation.framework/Modules/module.modulemap -fmodule-map-file\=/Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/MediaPlayer.framework/Modules/module.modulemap -o /Users/runner/work/eqplayer-ios/eqplayer-ios/build/Build/Intermediates.noindex/EQPlayer.build/Release-iphoneos/EQPlayer.build/Objects-normal/arm64/ViewController.o -disable-free -emit-obj -x objective-c /Users/runner/work/eqplayer-ios/eqplayer-ios/Sources/ViewController.m -target-abi darwinpcs -target-cpu apple-a7 -target-feature +v8a -target-feature +aes -target-feature +fp-armv8 -target-feature +neon -target-feature +perfmon -target-feature +sha2 -triple arm64-apple-ios14.0.0 -target-linker-version 1267 -target-sdk-version\=26.5 -fmodules-validate-system-headers -fno-modulemap-allow-subdirectory-search -isysroot /Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS26.5.sdk -resource-dir /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/clang/21 -fmodule-format\=obj -fmodule-file\=AVFoundation\=/Users/runner/work/eqplayer-ios/eqplayer-ios/build/Build/Intermediates.noindex/ExplicitPrecompiledModules/AVFoundation-30VC80CZUIUXHCJDZZ88WI2TW.pcm -fmodule-file\=MediaPlayer\=/Users/runner/work/eqplayer-ios/eqplayer-ios/build/Build/Intermediates.noindex/ExplicitPrecompiledModules/MediaPlayer-8SFY592ZI2RQZLH4UXFLB040R.pcm -fmodule-file\=UIKit\=/Users/runner/work/eqplayer-ios/eqplayer-ios/build/Build/Intermediates.noindex/ExplicitPrecompiledModules/UIKit-B0U20HSF9IO2WAUUUPOWU07CJ.pcm -fmodule-file\=UniformTypeIdentifiers\=/Users/runner/work/eqplayer-ios/eqplayer-ios/build/Build/Intermediates.noindex/ExplicitPrecompiledModules/UniformTypeIdentifiers-CZXMYW8WBMSH24IIWNM76S7ZP.pcm -I /Users/runner/work/eqplayer-ios/eqplayer-ios/build/Build/Intermediates.noindex/EQPlayer.build/Release-iphoneos/EQPlayer.build/EQPlayer-own-target-headers.hmap -I /Users/runner/work/eqplayer-ios/eqplayer-ios/build/Build/Intermediates.noindex/EQPlayer.build/Release-iphoneos/EQPlayer.build/EQPlayer-all-target-headers.hmap -I /Users/runner/work/eqplayer-ios/eqplayer-ios/build/Build/Products/Release-iphoneos/include -I /Users/runner/work/eqplayer-ios/eqplayer-ios/build/Build/Intermediates.noindex/EQPlayer.build/Release-iphoneos/EQPlayer.build/DerivedSources-normal/arm64 -I /Users/runner/work/eqplayer-ios/eqplayer-ios/build/Build/Intermediates.noindex/EQPlayer.build/Release-iphoneos/EQPlayer.build/DerivedSources/arm64 -I /Users/runner/work/eqplayer-ios/eqplayer-ios/build/Build/Intermediates.noindex/EQPlayer.build/Release-iphoneos/EQPlayer.build/DerivedSources -F /Users/runner/work/eqplayer-ios/eqplayer-ios/build/Build/Products/Release-iphoneos -iquote /Users/runner/work/eqplayer-ios/eqplayer-ios/build/Build/Intermediates.noindex/EQPlayer.build/Release-iphoneos/EQPlayer.build/EQPlayer-generated-files.hmap -iquote /Users/runner/work/eqplayer-ios/eqplayer-ios/build/Build/Intermediates.noindex/EQPlayer.build/Release-iphoneos/EQPlayer.build/EQPlayer-project-headers.hmap -isystem /Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS26.5.sdk/usr/local/include -isystem /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/clang/21/include -internal-externc-isystem /Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS26.5.sdk/usr/include -internal-externc-isystem /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/include -internal-iframework /Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS26.5.sdk/System/Library/Frameworks -internal-iframework /Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS26.5.sdk/System/Library/SubFrameworks -internal-iframework /Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS26.5.sdk/Library/Frameworks -ivfsstatcache /Users/runner/work/eqplayer-ios/eqplayer-ios/build/SDKStatCaches.noindex/iphoneos26.5-23F81a-688ef53f1462e2c8f657fdc38a81448fee66e23052a0157c865c76b268046726.sdkstatcache -std\=gnu11 -fexceptions -fskip-odr-check-in-gmf -fmodules -fno-implicit-modules -fobjc-exceptions -fmax-type-align\=16 -fpascal-strings -fstack-check -fvisibility\=hidden -fvisibility-inlines-hidden-static-local-var -mdarwin-stkchk-strong-link -fno-odr-hash-protocols -pic-level 2 -fencode-extended-block-signature -stack-protector 1 -fobjc-runtime\=ios-14.0.0 -fobjc-arc -fobjc-runtime-has-weak -fobjc-weak -fgnuc-version\=4.2.1 -fblocks -fno-convergent-functions -ffp-contract\=on -fclang-abi-compat\=4.0 -fno-experimental-relative-c++-abi-vtables -fno-file-reproducible -clang-vendor-feature\=+disableNonDependentMemberExprInCurrentInstantiation -clang-vendor-feature\=+enableAggressiveVLAFolding -clang-vendor-feature\=+revert09abecef7bbf -clang-vendor-feature\=+thisNoAlignAttr -clang-vendor-feature\=+thisNoNullAttr -clang-vendor-feature\=+disableAtImportPrivateFrameworkInImplementationError -O2 -fno-assume-unique-vtables -fdebug-compilation-dir\=/Users/runner/work/eqplayer-ios/eqplayer-ios -fcoverage-compilation-dir\=/Users/runner/work/eqplayer-ios/eqplayer-ios -fdwarf2-cfi-asm -fobjc-msgsend-selector-stubs -fregister-global-dtors-with-atexit -fno-strict-return -dwarf-version\=4 -debugger-tuning\=lldb -vectorize-loops -vectorize-slp -disable-llvm-verifier -dwarf-ext-refs -funwind-tables\=1 -enable-tlsdesc -clear-ast-before-backend -discard-value-names -main-file-name ViewController.m -mframe-pointer\=non-leaf -finline-functions -debug-info-kind\=standalone -Os -fno-loop-interchange -fdiagnostics-hotness-threshold\=0 -fdiagnostics-misexpect-tolerance\=0 -D NS_BLOCK_ASSERTIONS\=1 -D OBJC_OLD_DISPATCH_PROTOTYPES\=0 -fdefine-target-os-macros -MT dependencies -dependency-file /Users/runner/work/eqplayer-ios/eqplayer-ios/build/Build/Intermediates.noindex/EQPlayer.build/Release-iphoneos/EQPlayer.build/Objects-normal/arm64/ViewController.d -skip-unused-modulemap-deps
+
+CompileC /Users/runner/work/eqplayer-ios/eqplayer-ios/build/Build/Intermediates.noindex/EQPlayer.build/Release-iphoneos/EQPlayer.build/Objects-normal/arm64/LibraryViewController.o /Users/runner/work/eqplayer-ios/eqplayer-ios/Sources/LibraryViewController.m normal arm64 objective-c com.apple.compilers.llvm.clang.1_0.compiler (in target 'EQPlayer' from project 'EQPlayer')
+    cd /Users/runner/work/eqplayer-ios/eqplayer-ios
+    
+    Using response file: /Users/runner/work/eqplayer-ios/eqplayer-ios/build/Build/Intermediates.noindex/EQPlayer.build/Release-iphoneos/EQPlayer.build/Objects-normal/arm64/e6072d4f65d7061329687fe24e3d63a7-common-args.resp
+    
+    /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang -x objective-c -ivfsstatcache /Users/runner/work/eqplayer-ios/eqplayer-ios/build/SDKStatCaches.noindex/iphoneos26.5-23F81a-688ef53f1462e2c8f657fdc38a81448fee66e23052a0157c865c76b268046726.sdkstatcache -target arm64-apple-ios14.0 -fmessage-length\=0 -fdiagnostics-show-note-include-stack -fmacro-backtrace-limit\=0 -fno-color-diagnostics -fmodules-prune-interval\=86400 -fmodules-prune-after\=345600 -fbuild-session-file\=/Users/runner/work/eqplayer-ios/eqplayer-ios/build/ModuleCache.noindex/Session.modulevalidation -fmodules-validate-once-per-build-session -Wnon-modular-include-in-framework-module -Werror\=non-modular-include-in-framework-module -Wno-trigraphs -Wno-missing-field-initializers -Wno-missing-prototypes -Werror\=return-type -Wdocumentation -Wunreachable-code -Wquoted-include-in-framework-header -Wno-implicit-atomic-properties -Werror\=deprecated-objc-isa-usage -Wno-objc-interface-ivars -Werror\=objc-root-class -Wno-arc-repeated-use-of-weak -Wimplicit-retain-self -Wduplicate-method-match -Wno-missing-braces -Wparentheses -Wswitch -Wunused-function -Wno-unused-label -Wno-unused-parameter -Wunused-variable -Wunused-value -Wempty-body -Wuninitialized -Wconditional-uninitialized -Wno-unknown-pragmas -Wno-shadow -Wno-four-char-constants -Wno-conversion -Wconstant-conversion -Wint-conversion -Wbool-conversion -Wenum-conversion -Wno-float-conversion -Wnon-literal-null-conversion -Wobjc-literal-conversion -Wshorten-64-to-32 -Wpointer-sign -Wno-newline-eof -Wno-selector -Wno-strict-selector-match -Wundeclared-selector -Wdeprecated-implementations -Wno-implicit-fallthrough -isysroot /Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS26.5.sdk -fstrict-aliasing -Wprotocol -Wdeprecated-declarations -Wno-sign-conversion -Winfinite-recursion -Wcomma -Wblock-capture-autoreleasing -Wstrict-prototypes -Wno-semicolon-before-method-body -Wunguarded-availability @/Users/runner/work/eqplayer-ios/eqplayer-ios/build/Build/Intermediates.noindex/EQPlayer.build/Release-iphoneos/EQPlayer.build/Objects-normal/arm64/e6072d4f65d7061329687fe24e3d63a7-common-args.resp -MMD -MT dependencies -MF /Users/runner/work/eqplayer-ios/eqplayer-ios/build/Build/Intermediates.noindex/EQPlayer.build/Release-iphoneos/EQPlayer.build/Objects-normal/arm64/LibraryViewController.d --serialize-diagnostics /Users/runner/work/eqplayer-ios/eqplayer-ios/build/Build/Intermediates.noindex/EQPlayer.build/Release-iphoneos/EQPlayer.build/Objects-normal/arm64/LibraryViewController.dia -c /Users/runner/work/eqplayer-ios/eqplayer-ios/Sources/LibraryViewController.m -o /Users/runner/work/eqplayer-ios/eqplayer-ios/build/Build/Intermediates.noindex/EQPlayer.build/Release-iphoneos/EQPlayer.build/Objects-normal/arm64/LibraryViewController.o
+
+** BUILD FAILED **
+
+
+The following build commands failed:
+	CompileC /Users/runner/work/eqplayer-ios/eqplayer-ios/build/Build/Intermediates.noindex/EQPlayer.build/Release-iphoneos/EQPlayer.build/Objects-normal/arm64/ViewController.o /Users/runner/work/eqplayer-ios/eqplayer-ios/Sources/ViewController.m normal arm64 objective-c com.apple.compilers.llvm.clang.1_0.compiler (in target 'EQPlayer' from project 'EQPlayer')
+	Building project EQPlayer with scheme EQPlayer and configuration Release
+(2 failures)
