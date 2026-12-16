@@ -13,12 +13,16 @@ jobs:
     runs-on: macos-14
     steps:
       - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
 
       - name: Install xcodegen
         run: brew install xcodegen
 
       - name: Generate Xcode project
-        run: xcodegen generate
+        run: |
+          xcodegen generate 2>&1 | tee gen.log
+          xcodebuild -list -project EQPlayer.xcodeproj 2>&1 | tee -a gen.log
 
       - name: Build
         run: |
@@ -26,7 +30,7 @@ jobs:
           xcodebuild -project EQPlayer.xcodeproj -scheme EQPlayer \
             -configuration Release -sdk iphoneos -derivedDataPath build \
             CODE_SIGNING_ALLOWED=NO CODE_SIGNING_REQUIRED=NO CODE_SIGN_IDENTITY="" \
-            ARCHS=arm64 ONLY_ACTIVE_ARCH=NO build
+            ARCHS=arm64 ONLY_ACTIVE_ARCH=NO build 2>&1 | tee build.log
 
       - name: Package ipa
         run: |
@@ -53,3 +57,13 @@ jobs:
           prerelease: true
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+
+      - name: Commit logs on failure
+        if: failure()
+        run: |
+          git config user.email "ci@local"
+          git config user.name "ci"
+          cat gen.log build.log > ci.log 2>/dev/null || true
+          git add -f ci.log || true
+          git commit -m "ci: build log [skip ci]" || true
+          git push || true
