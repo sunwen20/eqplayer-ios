@@ -739,7 +739,7 @@ static const double kPresetGains[5][10] = {
     UIAlertController *alert = [UIAlertController alertControllerWithTitle:@"提示"
                                                                   message:text
                                                            preferredStyle:UIAlertControllerStyleAlert];
-    [alert addAction:[UIAlertAction actionWithTitle:@"知道了" style:UIAlertActionDefault handler:nil]];
+    [alert addAction:[UIAlertAction actionWithTitle:@"知道了" style:UIAlertActionStyleDefault handler:nil]];
     if (self.presentedViewController) {
         [self.presentedViewController dismissViewControllerAnimated:NO completion:^{
             [self presentViewController:alert animated:YES completion:nil];
