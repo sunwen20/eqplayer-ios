@@ -17,6 +17,7 @@ targets:
       - path: Sources
         excludes:
           - "Info.plist"
+      - path: Assets.xcassets
     dependencies:
       - sdk: MediaPlayer.framework
       - sdk: AVFoundation.framework
@@ -25,9 +26,10 @@ targets:
         PRODUCT_BUNDLE_IDENTIFIER: com.local.eqplayer
         INFOPLIST_FILE: Sources/Info.plist
         GENERATE_INFOPLIST_FILE: "NO"
+        ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
         TARGETED_DEVICE_FAMILY: "1,2"
-        MARKETING_VERSION: "1.1"
-        CURRENT_PROJECT_VERSION: "2"
+        MARKETING_VERSION: "1.2"
+        CURRENT_PROJECT_VERSION: "3"
         SWIFT_VERSION: "5.0"
         ENABLE_BITCODE: "NO"
         ONLY_ACTIVE_ARCH: "NO"
