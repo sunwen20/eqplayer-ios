@@ -1,0 +1,16 @@
+name: probe
+
+on:
+  push:
+    branches: [ main ]
+  workflow_dispatch:
+
+jobs:
+  linux:
+    runs-on: ubuntu-latest
+    steps:
+      - run: echo "linux runner ok" && uname -a
+  macos:
+    runs-on: macos-latest
+    steps:
+      - run: echo "mac runner ok" && sw_vers && xcodebuild -version
