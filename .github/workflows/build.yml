@@ -22,6 +22,17 @@ jobs:
           xcodebuild -version
           python3 -V
 
+      - name: Patch sources
+        run: |
+          sed -i '' 's/UIAlertActionDefault/UIAlertActionStyleDefault/g' Sources/ViewController.m
+          if ! git diff --quiet -- Sources/ViewController.m; then
+            git config user.email "ci@local"
+            git config user.name "ci"
+            git add Sources/ViewController.m
+            git commit -m "fix: UIAlertActionStyleDefault constant"
+            git push
+          fi
+
       - name: Make app icon
         run: |
           python3 -m pip install --quiet pillow || python3 -m pip install --quiet --break-system-packages pillow
